@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "replicate": "^1.4.0"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
